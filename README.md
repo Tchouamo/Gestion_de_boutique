@@ -3,7 +3,6 @@
 A lightweight web app that helps a small retail shop manage its stock and cash flow. It was built for my mother's shop in Yaoundé, Cameroon, which sells clothes, shoes, bags and accessories. It is designed to be easy to use for someone who is not comfortable with technology: French interface, large text, large buttons.
 
 **Current version:** Gestion de Boutique V2.0 (`Gestion de BoutiqueV2.0.html`)
-**Previous names:** Delph Shopping V1.0, Delph Shopping V2.0
 
 ---
 
