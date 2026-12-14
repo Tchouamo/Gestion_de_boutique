@@ -9,17 +9,8 @@ A lightweight web app to manage the **stock, sales, reservations and expenses** 
 
 I built it for my mother's shop in Yaoundé, Cameroon, which sells clothes, shoes, bags and accessories. It is designed for someone who is not comfortable with technology: **French interface, large text, large buttons, simple screens.**
 
-> **Live demo:** _add your GitHub Pages link here_
+> **Live demo:** _[add your GitHub Pages link here](https://github.com/Tchouamo/Gestion_de_boutique)_
 
-## Screenshots
-
-_Add 3 to 4 screenshots in a `docs/` folder (home, stock, sell, reservation receipt)._
-
-| Home | Stock | Sell | Reservation PDF |
-|------|-------|------|-----------------|
-| ![](docs/home.png) | ![](docs/stock.png) | ![](docs/sell.png) | ![](docs/reservation.png) |
-
----
 
 ## Table of contents
 
@@ -171,4 +162,4 @@ On a phone, open the link and use **Add to Home screen** to get an app-like icon
 
 _Add a license (for example MIT) by creating a `LICENSE` file, and write its name here._
 
-Built by **_your name_** for my mother's shop in Yaoundé. Feedback and ideas are welcome: open an issue.
+Built by **_RYAN PARKER TCHOUAMO TCHOUAMO_** for my mother's shop in Yaoundé. Feedback and ideas are welcome: open an issue.
