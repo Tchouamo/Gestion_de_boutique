@@ -204,4 +204,4 @@ On a phone, open the link and use **Add to Home screen** to get an app-like icon
 
 _Add a license (for example MIT) by creating a `LICENSE` file, and write its name here._
 
-Built by **_your name_** for my mother's shop in Yaoundé. Feedback and ideas are welcome: open an issue.
+Built by **_Ryan Parker Tchouamo Tchouamo_** for my mother's shop in Yaoundé. Feedback and ideas are welcome: open an issue.
